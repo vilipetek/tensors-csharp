@@ -1,0 +1,37 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 262' font-family='sans-serif' font-size='15' fill='#191919' text-anchor='middle'>
+<rect width='760' height='262' fill='#ffffff'/>
+<defs><marker id='b' viewBox='0 0 8 8' refX='7' refY='4' markerWidth='7' markerHeight='7' orient='auto'><path d='M0 0L8 4L0 8z' fill='#257de0'/></marker><marker id='r' viewBox='0 0 8 8' refX='7' refY='4' markerWidth='7' markerHeight='7' orient='auto'><path d='M0 0L8 4L0 8z' fill='#f47230'/></marker></defs>
+<text x='30' y='28' text-anchor='start' font-weight='bold'>Forward: calculate the error</text>
+<text x='30' y='152' text-anchor='start' font-weight='bold'>Backward: multiply the factors, starting at the error</text>
+<text x='95.0' y='60' font-size='13' fill='#666666'>price</text>
+<rect x='30' y='70' width='130' height='40' rx='5' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='95.0' y='96' font-size='17'>1</text>
+<text x='285.0' y='60' font-size='13' fill='#666666'>cost</text>
+<rect x='220' y='70' width='130' height='40' rx='5' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='285.0' y='96' font-size='17'>2</text>
+<text x='475.0' y='60' font-size='13' fill='#666666'>difference</text>
+<rect x='410' y='70' width='130' height='40' rx='5' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='475.0' y='96' font-size='17'>-4</text>
+<text x='665.0' y='60' font-size='13' fill='#666666'>error</text>
+<rect x='600' y='70' width='130' height='40' rx='5' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='665.0' y='96' font-size='17'>16</text>
+<path d='M165 90H215' stroke='#257de0' stroke-width='2' marker-end='url(#b)'/>
+<text x='190.0' y='80' font-size='13' fill='#666666'>× 2</text>
+<path d='M355 90H405' stroke='#257de0' stroke-width='2' marker-end='url(#b)'/>
+<text x='380.0' y='80' font-size='13' fill='#666666'>- 6</text>
+<path d='M545 90H595' stroke='#257de0' stroke-width='2' marker-end='url(#b)'/>
+<text x='570.0' y='80' font-size='13' fill='#666666'>squared</text>
+<rect x='30' y='186' width='130' height='40' rx='5' fill='#fdeee4' stroke='#f0b08a' stroke-width='1.5'/>
+<text x='95.0' y='212' font-size='17'>-8 × 2 = -16</text>
+<rect x='220' y='186' width='130' height='40' rx='5' fill='#fdeee4' stroke='#f0b08a' stroke-width='1.5'/>
+<text x='285.0' y='212' font-size='17'>-8 × 1 = -8</text>
+<rect x='410' y='186' width='130' height='40' rx='5' fill='#fdeee4' stroke='#f0b08a' stroke-width='1.5'/>
+<text x='475.0' y='212' font-size='17'>-8</text>
+<path d='M215 206H165' stroke='#f47230' stroke-width='2' marker-end='url(#r)'/>
+<text x='190.0' y='196' font-size='13' fill='#666666'>factor 2</text>
+<path d='M405 206H355' stroke='#f47230' stroke-width='2' marker-end='url(#r)'/>
+<text x='380.0' y='196' font-size='13' fill='#666666'>factor 1</text>
+<path d='M665.0 115V206H545' fill='none' stroke='#f47230' stroke-width='2' marker-end='url(#r)'/>
+<text x='601.0' y='196' font-size='13' fill='#666666'>factor -8</text>
+<text x='95.0' y='246' font-size='13' fill='#666666'>the gradient of the price</text>
+</svg>

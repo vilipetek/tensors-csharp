@@ -1,0 +1,24 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 380' font-family='sans-serif' font-size='13' fill='#666666'>
+<rect width='720' height='380' fill='#ffffff'/>
+<text x='60' y='26' font-size='16' fill='#191919'>The error for every possible price of bread</text>
+<path d='M60 330H690' stroke='#e5e5e5'/><text x='50' y='334' text-anchor='end'>0</text>
+<path d='M60 275H690' stroke='#e5e5e5'/><text x='50' y='279' text-anchor='end'>5</text>
+<path d='M60 220H690' stroke='#e5e5e5'/><text x='50' y='224' text-anchor='end'>10</text>
+<path d='M60 165H690' stroke='#e5e5e5'/><text x='50' y='169' text-anchor='end'>15</text>
+<path d='M60 110H690' stroke='#e5e5e5'/><text x='50' y='114' text-anchor='end'>20</text>
+<path d='M60 55H690' stroke='#e5e5e5'/><text x='50' y='59' text-anchor='end'>25</text>
+<text x='123.0' y='350' text-anchor='middle'>1</text>
+<text x='249.0' y='350' text-anchor='middle'>2</text>
+<text x='375.0' y='350' text-anchor='middle'>3</text>
+<text x='501.0' y='350' text-anchor='middle'>4</text>
+<text x='627.0' y='350' text-anchor='middle'>5</text>
+<text x='375' y='372' text-anchor='middle'>Guessed price</text>
+<path d='M60.0 55.0 L66.3 65.9 L72.6 76.6 L78.9 87.0 L85.2 97.2 L91.5 107.2 L97.8 117.0 L104.1 126.6 L110.4 136.0 L116.7 145.1 L123.0 154.0 L129.3 162.7 L135.6 171.2 L141.9 179.4 L148.2 187.4 L154.5 195.2 L160.8 202.8 L167.1 210.2 L173.4 217.4 L179.7 224.3 L186.0 231.0 L192.3 237.5 L198.6 243.8 L204.9 249.8 L211.2 255.6 L217.5 261.2 L223.8 266.6 L230.1 271.8 L236.4 276.8 L242.7 281.5 L249.0 286.0 L255.3 290.3 L261.6 294.4 L267.9 298.2 L274.2 301.8 L280.5 305.2 L286.8 308.4 L293.1 311.4 L299.4 314.2 L305.7 316.7 L312.0 319.0 L318.3 321.1 L324.6 323.0 L330.9 324.6 L337.2 326.0 L343.5 327.2 L349.8 328.2 L356.1 329.0 L362.4 329.6 L368.7 329.9 L375.0 330.0 L381.3 329.9 L387.6 329.6 L393.9 329.0 L400.2 328.2 L406.5 327.2 L412.8 326.0 L419.1 324.6 L425.4 323.0 L431.7 321.1 L438.0 319.0 L444.3 316.7 L450.6 314.2 L456.9 311.4 L463.2 308.4 L469.5 305.2 L475.8 301.8 L482.1 298.2 L488.4 294.4 L494.7 290.3 L501.0 286.0 L507.3 281.5 L513.6 276.8 L519.9 271.8 L526.2 266.6 L532.5 261.2 L538.8 255.6 L545.1 249.8 L551.4 243.8 L557.7 237.5 L564.0 231.0 L570.3 224.3 L576.6 217.4 L582.9 210.2 L589.2 202.8 L595.5 195.2 L601.8 187.4 L608.1 179.4 L614.4 171.2 L620.7 162.7 L627.0 154.0 L633.3 145.1 L639.6 136.0 L645.9 126.6 L652.2 117.0 L658.5 107.2 L664.8 97.2 L671.1 87.0 L677.4 76.6 L683.7 65.9 L690.0 55.0' fill='none' stroke='#257de0' stroke-width='2'/>
+<path d='M66.3 74.8L217.5 286.0' stroke='#666666' stroke-width='1.5' stroke-dasharray='5 4'/>
+<circle cx='123.0' cy='154.0' r='5.5' fill='#f47230' stroke='#ffffff' stroke-width='2'/>
+<circle cx='324.6' cy='323.0' r='5.5' fill='#f47230' stroke='#ffffff' stroke-width='2'/>
+<circle cx='364.9' cy='329.7' r='5.5' fill='#f47230' stroke='#ffffff' stroke-width='2'/>
+<text x='137.0' y='152' fill='#191919'>First guess: $1. The slope here is -16,</text><text x='137.0' y='169' fill='#191919' stroke='#ffffff' stroke-width='4' paint-order='stroke'>so a higher price makes the error smaller.</text>
+<path d='M324.6 314.0V261.8' stroke='#666666'/><text x='324.6' y='256.3' text-anchor='middle' fill='#191919'>Round 1: $2.60</text>
+<path d='M364.9 320.7V294.8' stroke='#666666'/><text x='360.9' y='289.3' fill='#191919'>Round 2: $2.92</text>
+</svg>

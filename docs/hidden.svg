@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 300' font-family='sans-serif' font-size='15' fill='#191919' text-anchor='middle'>
+<rect width='760' height='300' fill='#ffffff'/>
+<defs><marker id='n' viewBox='0 0 8 8' refX='7' refY='4' markerWidth='7' markerHeight='7' orient='auto'><path d='M0 0L8 4L0 8z' fill='#9a9a9a'/></marker></defs>
+<text x='70' y='28' font-weight='bold'>Inputs</text>
+<text x='355' y='28' font-weight='bold'>Hidden layer</text>
+<text x='655' y='28' font-weight='bold'>Answer</text>
+<path d='M96 98L254 98' stroke='#9a9a9a' stroke-width='1.8' marker-end='url(#n)'/><rect x='173' y='88' width='34' height='20' fill='#ffffff'/><text x='190' y='103' font-size='14'>× 1</text>
+<path d='M96 110L254 196' stroke='#9a9a9a' stroke-width='1.8' marker-end='url(#n)'/><rect x='133' y='128' width='34' height='20' fill='#ffffff'/><text x='150' y='143' font-size='14'>× 1</text>
+<path d='M96 206L254 120' stroke='#9a9a9a' stroke-width='1.8' marker-end='url(#n)'/><rect x='133' y='168' width='34' height='20' fill='#ffffff'/><text x='150' y='183' font-size='14'>× 1</text>
+<path d='M96 218L254 218' stroke='#9a9a9a' stroke-width='1.8' marker-end='url(#n)'/><rect x='173' y='208' width='34' height='20' fill='#ffffff'/><text x='190' y='223' font-size='14'>× 1</text>
+<path d='M456 104L564 142' stroke='#9a9a9a' stroke-width='1.8' marker-end='url(#n)'/><rect x='491' y='112' width='34' height='20' fill='#ffffff'/><text x='508' y='127' font-size='14'>× 1</text>
+<path d='M456 212L564 174' stroke='#9a9a9a' stroke-width='1.8' marker-end='url(#n)'/><rect x='491' y='184' width='34' height='20' fill='#ffffff'/><text x='508' y='199' font-size='14'>× (-1)</text>
+<circle cx='70' cy='98' r='24' fill='#f6f6f6' stroke='#c4c4c4' stroke-width='1.5'/><text x='70' y='104' font-size='17'>A</text>
+<circle cx='70' cy='218' r='24' fill='#f6f6f6' stroke='#c4c4c4' stroke-width='1.5'/><text x='70' y='224' font-size='17'>B</text>
+<rect x='258' y='64' width='194' height='68' rx='6' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/><text x='355.0' y='93' font-weight='bold'>At least one is 1?</text><text x='355.0' y='116' font-size='13' fill='#666666'>bias -0.5</text>
+<rect x='258' y='184' width='194' height='68' rx='6' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/><text x='355.0' y='213' font-weight='bold'>Both are 1?</text><text x='355.0' y='236' font-size='13' fill='#666666'>bias -1.5</text>
+<rect x='568' y='124' width='174' height='68' rx='6' fill='#fdeee4' stroke='#f0b08a' stroke-width='1.5'/><text x='655.0' y='153' font-weight='bold'>First, but not both?</text><text x='655.0' y='176' font-size='13' fill='#666666'>bias -0.5</text>
+<text x='380' y='284' font-size='13' fill='#666666'>Each neuron adds up its inputs and its bias, and says 1 if the total is above 0, otherwise 0.</text>
+</svg>

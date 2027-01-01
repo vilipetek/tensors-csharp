@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Part1/Part1.csproj" />
+  <Project Path="Part2/Part2.csproj" />
+  <Project Path="Part3/Part3.csproj" />
+  <Project Path="Part4/Part4.csproj" />
+  <Project Path="Part5/Part5.csproj" />
+  <Project Path="Tensors.Tests/Tensors.Tests.csproj" />
+  <Project Path="Tensors/Tensors.csproj" />
+</Solution>

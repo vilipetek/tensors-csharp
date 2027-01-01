@@ -1,0 +1,63 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Part 1",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/Part1/bin/Debug/net10.0/Part1.dll",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build"
+        },
+        {
+            "name": "Part 2",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/Part2/bin/Debug/net10.0/Part2.dll",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build"
+        },
+        {
+            "name": "Part 3",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/Part3/bin/Debug/net10.0/Part3.dll",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build"
+        },
+        {
+            "name": "Part 4",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/Part4/bin/Debug/net10.0/Part4.dll",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build"
+        },
+        {
+            "name": "Part 5",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/Part5/bin/Debug/net10.0/Part5.dll",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build"
+        },
+        {
+            "name": "Tests",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/Tensors.Tests/bin/Debug/net10.0/Tensors.Tests.dll",
+            "args": [
+                "--output",
+                "Detailed"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build"
+        }
+    ]
+}

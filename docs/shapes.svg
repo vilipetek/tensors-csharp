@@ -1,0 +1,54 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 250' font-family='sans-serif' font-size='15' fill='#191919' text-anchor='middle'>
+<rect width='760' height='250' fill='#ffffff'/>
+<defs><marker id='a' viewBox='0 0 8 8' refX='7' refY='4' markerWidth='7' markerHeight='7' orient='auto'><path d='M0 0L8 4L0 8z' fill='#9a9a9a'/></marker></defs>
+<text x='70' y='32' font-size='15' fill='#191919' text-anchor='middle' font-weight='bold'>A number</text>
+<text x='70' y='215' font-size='14' fill='#666666' text-anchor='middle'>shape [ ]</text>
+<text x='222' y='32' font-size='15' fill='#191919' text-anchor='middle' font-weight='bold'>A list</text>
+<text x='222' y='215' font-size='14' fill='#666666' text-anchor='middle'>shape [3]</text>
+<text x='412' y='32' font-size='15' fill='#191919' text-anchor='middle' font-weight='bold'>A table</text>
+<text x='412' y='215' font-size='14' fill='#666666' text-anchor='middle'>shape [2, 3]</text>
+<text x='632' y='32' font-size='15' fill='#191919' text-anchor='middle' font-weight='bold'>A stack of tables</text>
+<text x='632' y='215' font-size='14' fill='#666666' text-anchor='middle'>shape [2, 2, 3]</text>
+<rect x='48' y='95' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='70.0' y='118.0'>21.5</text>
+<rect x='156' y='95' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='178.0' y='118.0'>14</text>
+<rect x='200' y='95' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='222.0' y='118.0'>22</text>
+<rect x='244' y='95' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='266.0' y='118.0'>17</text>
+<rect x='346' y='77' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='368.0' y='100.0'>14</text>
+<rect x='390' y='77' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='412.0' y='100.0'>22</text>
+<rect x='434' y='77' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='456.0' y='100.0'>17</text>
+<rect x='346' y='113' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='368.0' y='136.0'>12</text>
+<rect x='390' y='113' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='412.0' y='136.0'>19</text>
+<rect x='434' y='113' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='456.0' y='136.0'>15</text>
+<rect x='578' y='66' width='44' height='36' fill='#fdeee4' stroke='#f0b08a' stroke-width='1.5'/>
+<rect x='622' y='66' width='44' height='36' fill='#fdeee4' stroke='#f0b08a' stroke-width='1.5'/>
+<rect x='666' y='66' width='44' height='36' fill='#fdeee4' stroke='#f0b08a' stroke-width='1.5'/>
+<rect x='578' y='102' width='44' height='36' fill='#fdeee4' stroke='#f0b08a' stroke-width='1.5'/>
+<rect x='622' y='102' width='44' height='36' fill='#fdeee4' stroke='#f0b08a' stroke-width='1.5'/>
+<rect x='666' y='102' width='44' height='36' fill='#fdeee4' stroke='#f0b08a' stroke-width='1.5'/>
+<rect x='554' y='86' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='576.0' y='109.0'>14</text>
+<rect x='598' y='86' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='620.0' y='109.0'>22</text>
+<rect x='642' y='86' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='664.0' y='109.0'>17</text>
+<rect x='554' y='122' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='576.0' y='145.0'>12</text>
+<rect x='598' y='122' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='620.0' y='145.0'>19</text>
+<rect x='642' y='122' width='44' height='36' fill='#f4f8fd' stroke='#8fb8ea' stroke-width='1.5'/>
+<text x='664.0' y='145.0'>15</text>
+<text x='632' y='180' font-size='13' fill='#666666' text-anchor='middle'>one city behind the other</text>
+<text x='70' y='180' font-size='13' fill='#666666' text-anchor='middle'>temperature now</text>
+<text x='222' y='180' font-size='13' fill='#666666' text-anchor='middle'>one day</text>
+<text x='412' y='180' font-size='13' fill='#666666' text-anchor='middle'>two days</text>
+</svg>
